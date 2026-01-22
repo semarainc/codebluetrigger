@@ -1,0 +1,29 @@
+{
+  "clusters": [
+    {
+      "name": "Cluster 1",
+      "broker": "cluster1.s1.eu.hivemq.cloud",
+      "port": 8883,
+      "username": "akun1",
+      "password": "akunpass1",
+      "enabled": true
+    },
+    {
+      "name": "Cluster 2",
+      "broker": "cluster2.s1.eu.hivemq.cloud",
+      "port": 8883,
+      "username": "akun2",
+      "password": "akunpass2",
+      "enabled": true
+    },
+    {
+      "name": "Cluster 3",
+      "broker": "cluster3.s1.eu.hivemq.cloud",
+      "port": 8883,
+      "username": "akun3",
+      "password": "akunpass3",
+      "enabled": true
+    }
+  ],
+  "auto_start": false
+}

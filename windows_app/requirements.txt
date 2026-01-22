@@ -1,0 +1,5 @@
+PyQt5>=5.15.0
+paho-mqtt>=1.6.0
+pygame>=2.5.0
+pyinstaller
+pillow
