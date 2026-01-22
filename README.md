@@ -27,16 +27,16 @@ Sistem notifikasi darurat berbasis MQTT yang terdiri dari 3 komponen utama:
 │  Android        │               │   HiveMQ Cloud  │
 │  (Publisher)    │               │   (3 Cluster)   │
 └─────────────────┘               │                 │
-                                  │                 │     Audio
-┌─────────────────┐               │                 │──────────────▶ Speaker
-│  Aplikasi Web   │──────────────▶│                 │               (Pusat Info)
+                                  │                 │
+┌─────────────────┐               │                 │
+│  Aplikasi Web   │──────────────▶│                 │               
 │  (PWA)          │               └────────┬────────┘
 └─────────────────┘                        │
                                            ▼
                                   ┌─────────────────┐
-                                  │  Aplikasi       │
-                                  │  Windows        │
-                                  │  (Subscriber)   │
+                                  │  Aplikasi       │     Audio
+                                  │  Windows        │──────────────▶ Speaker
+                                  │  (Subscriber)   │              (Pusat Info)
                                   └─────────────────┘
 ```
 
